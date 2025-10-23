@@ -1,0 +1,53 @@
+{
+  "version": 2,
+  "update_time": "2025-10-23T12:00:00Z",
+  "list": [
+    {
+      "name": "学习资料#{https://unahui.lanzoul.com/b0hd28eza}{0}",
+      "id": "7"
+    },
+    {
+      "name": "影视软件#{https://unahui.lanzoul.com/b00y3azfi}{0}",
+      "id": "6"
+    },
+    {
+      "name": "小说漫画#{https://unahui.lanzoul.com/b0hbvsg0j}{0}",
+      "id": "3"
+    },
+    {
+      "name": "实用软件#{https://unahui.lanzoul.com/b00y37ghi}{0}",
+      "id": "1"
+    }
+  ],
+  "mine_config": {
+    "function_cards": [
+      {
+        "id": "address",
+        "name": "永久地址",
+        "url": "https://your-permanent-link.com"
+      },
+      {
+        "id": "contact",
+        "name": "联系方式",
+        "url": "https://t.me/your-telegram"
+      },
+      {
+        "id": "feedback",
+        "name": "问题反馈",
+        "url": "https://github.com/your-repo/issues"
+      },
+      {
+        "id": "channel",
+        "name": "官方频道",
+        "url": "https://t.me/your-channel"
+      }
+    ]
+  },
+  "app_config": {
+    "force_update": false,
+    "latest_version": "1.0.0",
+    "download_url": "https://unahui.lanzoul.com/b0hdg1ybi",
+    "update_message": "新版本可用，建议更新",
+    "min_supported_version": "1.0.0"
+  }
+}
